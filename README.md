@@ -62,3 +62,4 @@ Set a separate Windows account for remote sessions on the host machine before yo
 Splashtop and Splashtop Business Access Pro are trademarks of Splashtop Inc. This page is an independent writeup and is not affiliated with or endorsed by the vendor. Product names and behavior may change in future versions.
 
 <!-- m:ca84e07493 -->
+
